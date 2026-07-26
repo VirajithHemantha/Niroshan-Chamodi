@@ -24,7 +24,7 @@ export default function App() {
 
   let eventLabel = 'Our Wedding Celebration';
 
-  const weddingDate = new Date('2026-08-14T10:15:00');
+  const weddingDate = new Date('2026-09-12T15:30:00');
 
   useEffect(() => {
     if (isAdminRoute()) return;
@@ -111,8 +111,6 @@ export default function App() {
             key="envelope"
             onComplete={handleEnvelopeComplete}
             onMusicStart={handleMusicStart}
-            event={eventParam}
-            readyToTransition={assetsReady}
           />
         )}
       </AnimatePresence>

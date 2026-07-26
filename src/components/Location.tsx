@@ -10,20 +10,20 @@ export const Location: React.FC<LocationProps> = ({ event = 'both' }) => {
   const venues = [
     {
       id: 'ceremony',
-      name: "St. Mary's Church",
-      city: "Negombo",
+      name: "Chiesa di San Giuseppe dei Vecchi",
+      city: "Napoli",
       quote: `"A beautiful and sacred place where we will unite in holy matrimony."`,
-      liveLocationUrl: "https://maps.app.goo.gl/kPtBACZFd3AcKa1u9",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Negombo%2C_St._Mary%27s_Church%2C_2025-07_CN-02.jpg",
+      liveLocationUrl: "https://maps.app.goo.gl/nkDkM6u7Rhty1x867",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Monument_of_Dante_Alighieri_in_Piazza_Dante_Napoli._Campania%2C_Italy%2C_South_Europe-2.jpg/960px-Monument_of_Dante_Alighieri_in_Piazza_Dante_Napoli._Campania%2C_Italy%2C_South_Europe-2.jpg.webp",
       label: "The Ceremony"
     },
     {
       id: 'reception',
-      name: "Centrium Ballroom, Avenra Gardens",
-      city: "Negombo",
+      name: "Galleria Umberto 1",
+      city: "Napoli",
       quote: `"A serene and elegant setting where we will celebrate our wedding function with joy and laughter."`,
-      liveLocationUrl: "https://maps.app.goo.gl/3HPomRVMHdbHUbo86",
-      imageUrl: "https://www.aha.lk/img/projects/1%20%281%291565002653.jpg",
+      liveLocationUrl: "https://maps.app.goo.gl/nwFPMJpzEYkLJmKg8",
+      imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrJuu8_yQEU5Bv6XQxzbKI391bSIwXk3QrFxOimmYsDQlnbI64maS2gk8&s=10",
       label: "The Reception"
     }
   ];
