@@ -50,8 +50,7 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
               <Calendar className="w-8 h-8 text-white" />
             </div>
             
-            <h3 className="text-3xl sm:text-4xl font-display text-white mb-2 tracking-wide drop-shadow-md">Church Ceremony</h3>
-            <p className="text-green-100/80 uppercase tracking-widest text-xs font-semibold mb-8">Theme: Green & White</p>
+            <h3 className="text-3xl sm:text-4xl font-display text-white mb-8 tracking-wide drop-shadow-md">Church Ceremony</h3>
             
             <div className="space-y-6 text-white/90 font-serif text-lg w-full">
               <div className="flex flex-col items-center gap-2 pb-6 border-b border-white/10">
@@ -84,8 +83,7 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
               <Calendar className="w-8 h-8 text-[#d4af37]" />
             </div>
             
-            <h3 className="text-3xl sm:text-4xl font-display text-white mb-2 tracking-wide drop-shadow-md">Evening Reception</h3>
-            <p className="text-[#d4af37]/90 uppercase tracking-widest text-xs font-semibold mb-8">Theme: Maroon (Merun)</p>
+            <h3 className="text-3xl sm:text-4xl font-display text-white mb-8 tracking-wide drop-shadow-md">Evening Reception</h3>
             
             <div className="space-y-6 text-white/90 font-serif text-lg w-full">
               <div className="flex flex-col items-center gap-2 pb-6 border-b border-[#d4af37]/20">
@@ -95,7 +93,7 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
               
               <div className="flex flex-col items-center gap-2 pt-2">
                 <MapPin className="w-5 h-5 text-[#d4af37]" />
-                <span className="leading-relaxed max-w-[280px]">Galleria Umberto 1<br/><span className="text-sm opacity-80">(Next to Club Galleria)</span></span>
+                <span className="leading-relaxed max-w-[280px]">Maharlika Club Galleria<br/><span className="text-sm opacity-80">(Galleria Umberto 1)</span></span>
               </div>
             </div>
           </div>

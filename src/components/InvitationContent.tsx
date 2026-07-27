@@ -123,6 +123,9 @@ export function InvitationContent({
           <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.4em] font-sans text-stone-400 font-semibold block mb-8">
             September 12, 2026
           </span>
+          <p className="text-[#D4AF37] text-[10px] mt-4 font-sans tracking-[0.2em] uppercase font-semibold">
+            Want a beautiful wedding website like this? Create yours with <a target="_blank" rel="noreferrer" className="text-stone-500 hover:text-[#D4AF37] underline transition-colors" href="https://wa.me/94707819074">invitemint</a>
+          </p>
         </footer>
       </DeferredMount>
     </motion.div>

@@ -19,7 +19,7 @@ export const Location: React.FC<LocationProps> = ({ event = 'both' }) => {
     },
     {
       id: 'reception',
-      name: "Galleria Umberto 1",
+      name: "Maharlika Club Galleria",
       city: "Napoli",
       quote: `"A serene and elegant setting where we will celebrate our wedding function with joy and laughter."`,
       liveLocationUrl: "https://maps.app.goo.gl/nwFPMJpzEYkLJmKg8",
